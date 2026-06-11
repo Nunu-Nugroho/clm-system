@@ -1,0 +1,17 @@
+{
+	"ulid": "01KTT68FXE91NC3K5A5H5E186E",
+	"minTime": 1781114400382,
+	"maxTime": 1781121600000,
+	"stats": {
+		"numSamples": 3385703,
+		"numSeries": 9093,
+		"numChunks": 28894
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KTT68FXE91NC3K5A5H5E186E"
+		]
+	},
+	"version": 1
+}
